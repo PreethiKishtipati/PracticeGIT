@@ -7,6 +7,7 @@ test('@Child windows hadl', async ({browser})=>
     const userName = page.locator('#username');
     await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
     const documentLink = page.locator("[href*='documents-request']");
+    const varia ="test";
  
     const [newPage]=await Promise.all(
    [
